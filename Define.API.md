@@ -37,9 +37,9 @@ with a variatery of <code>define</code> signatures.</p></div>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js">define.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js">define.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js#L6">lineno 6</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js#L6">lineno 6</a>
 </li>
 </ul></dd>
 </dl>
@@ -58,9 +58,9 @@ with a variatery of <code>define</code> signatures.</p></div>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js">define.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js">define.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js#L94">lineno 94</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js#L94">lineno 94</a>
 </li>
 </ul></dd>
 </dl>
@@ -76,9 +76,9 @@ with a variatery of <code>define</code> signatures.</p></div>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js">define.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js">define.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js#L82">lineno 82</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js#L82">lineno 82</a>
 </li>
 </ul></dd>
 </dl>
@@ -94,9 +94,9 @@ with a variatery of <code>define</code> signatures.</p></div>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js">define.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js">define.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js#L69">lineno 69</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js#L69">lineno 69</a>
 </li>
 </ul></dd>
 </dl>
@@ -113,9 +113,9 @@ modules come through here, named and anonymous.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js">define.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js">define.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js#L15">lineno 15</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js#L15">lineno 15</a>
 </li>
 </ul></dd>
 </dl>
@@ -132,9 +132,9 @@ are properly converted to named defintions when applicable.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js">define.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js">define.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/define.js#L38">lineno 38</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/define.js#L38">lineno 38</a>
 </li>
 </ul></dd>
 </dl>

@@ -70,9 +70,9 @@ hierarchy of modules requesting other modules.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/compile.js">compile.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/compile.js">compile.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/compile.js#L16">lineno 16</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/compile.js#L16">lineno 16</a>
 </li>
 </ul></dd>
 </dl>
@@ -105,9 +105,9 @@ calls, then figuring out what type of Module is created.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/compile.js">compile.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/compile.js">compile.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/compile.js#L48">lineno 48</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/compile.js#L48">lineno 48</a>
 </li>
 </ul></dd>
 </dl>
@@ -132,9 +132,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/compile.js">compile.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/compile.js">compile.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/compile.js#L24">lineno 24</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/compile.js#L24">lineno 24</a>
 </li>
 </ul></dd>
 </dl>

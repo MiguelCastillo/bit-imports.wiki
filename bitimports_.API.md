@@ -39,9 +39,9 @@ synchronously and asynchronously in <code>AMD</code> and <code>CJS</code> module
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L290">lineno 290</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L290">lineno 290</a>
 </li>
 </ul></dd>
 </dl>

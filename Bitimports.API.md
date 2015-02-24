@@ -163,9 +163,9 @@ debugging because transforms' names are logged</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L68">lineno 68</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L68">lineno 68</a>
 </li>
 </ul></dd>
 </dl>
@@ -239,9 +239,9 @@ debugging because transforms' names are logged</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L27">lineno 27</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L27">lineno 27</a>
 </li>
 </ul></dd>
 </dl>
@@ -257,9 +257,9 @@ debugging because transforms' names are logged</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L96">lineno 96</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L96">lineno 96</a>
 </li>
 </ul></dd>
 </dl>
@@ -275,9 +275,9 @@ debugging because transforms' names are logged</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L93">lineno 93</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L93">lineno 93</a>
 </li>
 </ul></dd>
 </dl>
@@ -293,9 +293,9 @@ debugging because transforms' names are logged</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L90">lineno 90</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L90">lineno 90</a>
 </li>
 </ul></dd>
 </dl>
@@ -311,9 +311,9 @@ debugging because transforms' names are logged</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L99">lineno 99</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L99">lineno 99</a>
 </li>
 </ul></dd>
 </dl>
@@ -363,9 +363,9 @@ valid options.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L245">lineno 245</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L245">lineno 245</a>
 </li>
 </ul></dd>
 </dl>
@@ -423,9 +423,9 @@ instance of bit imports.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L190">lineno 190</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L190">lineno 190</a>
 </li>
 </ul></dd>
 <dt class="tag-see">See:</dt>
@@ -511,9 +511,9 @@ returned when the module is imported.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L171">lineno 171</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L171">lineno 171</a>
 </li>
 </ul></dd>
 </dl>
@@ -550,9 +550,9 @@ instance of bit imports.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L207">lineno 207</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L207">lineno 207</a>
 </li>
 </ul></dd>
 <dt class="tag-see">See:</dt>
@@ -609,9 +609,9 @@ with.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L114">lineno 114</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L114">lineno 114</a>
 </li>
 </ul></dd>
 </dl>
@@ -676,9 +676,9 @@ passed into the factory callback method.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L127">lineno 127</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L127">lineno 127</a>
 </li>
 </ul></dd>
 </dl>
@@ -737,9 +737,9 @@ mocked modules is needed.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L151">lineno 151</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L151">lineno 151</a>
 </li>
 </ul></dd>
 </dl>
@@ -794,9 +794,9 @@ workflow.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L221">lineno 221</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/bit-imports.js#L221">lineno 221</a>
 </li>
 </ul></dd>
 </dl>

@@ -32,9 +32,9 @@ Fetcher
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/fetchxhr.js">fetchxhr.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/fetchxhr.js">fetchxhr.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/fetchxhr.js#L9">lineno 9</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/fetchxhr.js#L9">lineno 9</a>
 </li>
 </ul></dd>
 </dl>
@@ -53,9 +53,9 @@ Fetcher
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/fetchxhr.js">fetchxhr.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/fetchxhr.js">fetchxhr.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/fetchxhr.js#L22">lineno 22</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/master/fetchxhr.js#L22">lineno 22</a>
 </li>
 </ul></dd>
 </dl>
