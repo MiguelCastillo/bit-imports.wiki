@@ -1,3 +1,30 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Class: Bitimports](#class-bitimports)
+      - [<private> new Bitimports(options)](#private-new-bitimportsoptions)
+  - [
+Bitimports
+](#bitimports)
+    - [Members](#members)
+      - [<private, static> defaults](#private-static-defaults)
+      - [<static> Logger](#static-logger)
+      - [<static> Module](#static-module)
+      - [<static> Promise](#static-promise)
+      - [<static> Utils](#static-utils)
+    - [Methods](#methods)
+      - [AST(source, options) → {Object}](#astsource-options-→-object)
+      - [config(options) → {Bitimports}](#configoptions-→-bitimports)
+      - [define(name, dependencies, factory)](#definename-dependencies-factory)
+      - [factory(options) → {Bitimports}](#factoryoptions-→-bitimports)
+      - [import(names) → {Promise}](#importnames-→-promise)
+      - [register(name, deps, factory)](#registername-deps-factory)
+      - [require(names, ready, options) → {Promise|Module}](#requirenames-ready-options-→-promise|module)
+      - [transform(source) → {Promise}](#transformsource-→-promise)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Class: Bitimports</h1>

@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Class: Compile](#class-compile)
+  - [
+Compile
+](#compile)
+      - [new Compile(fetcher, moduleMeta, parentMeta) → {function}](#new-compilefetcher-modulemeta-parentmeta-→-function)
+    - [Methods](#methods)
+      - [<inner> compile() → {Module}](#inner-compile-→-module)
+      - [<private, inner> evaluate()](#private-inner-evaluate)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Class: Compile</h1>
