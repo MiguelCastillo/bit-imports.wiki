@@ -18,9 +18,9 @@ Require
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/require.js">require.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/require.js">require.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/require.js#L5">lineno 5</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/require.js#L5">lineno 5</a>
 </li>
 </ul></dd>
 </dl>
@@ -83,9 +83,9 @@ Require
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/require.js">require.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/require.js">require.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/require.js#L21">lineno 21</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/require.js#L21">lineno 21</a>
 </li>
 </ul></dd>
 </dl>

@@ -6,27 +6,15 @@
 <h2>
 Bitimports
 </h2>
-<div class="class-description"><p>Bitimports is a facade that exposes an interface for module
-management.</p></div>
 </header>
 <article>
 <div class="container-overview">
 <dt>
-<h4 class="name" id="Bitimports"><span class="type-signature"></span>new Bitimports<span class="signature">(options)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="Bitimports"><span class="type-signature">&lt;private> </span>new Bitimports<span class="signature">(options)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>Bitimports is a facade that exposes an interface for module management.
-It exposes methods like <code>require</code>, <code>define</code>, <code>import</code>, and <code>register</code> to
-provide a comprehensive system for loading modules synchronously and
-asynchronously in <code>AMD</code> and <code>CJS</code> module formats.</p>
-<p>In the browser, the primary way of loading bit imports into the host
-application is via script tag, in which case it is exported to the global
-object as <code>Bitimports</code>. <code>Bitimports</code> is already a fully functioning instance
-that you generally configure to teach it how your application is structured.
-bit imports is <code>UMD</code> compliant, so feel free to load it via <code>AMD</code> or <code>CJS</code>.
-The goal of the configuration step is to help you make your code simple and
-readable when importing and exporting modules.</p>
+<p>Bitimports is a facade that exposes an interface for module management.</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -148,14 +136,162 @@ debugging because transforms' names are logged</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js#L70">lineno 70</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L68">lineno 68</a>
 </li>
 </ul></dd>
 </dl>
 </dd>
 </div>
+<h3 class="subsection-title">Members</h3>
+<dl>
+<dt>
+<h4 class="name" id="defaults"><span class="type-signature">&lt;private, static> </span>defaults<span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Default options for bit imports instances</p>
+</div>
+<dl class="details">
+<h5 class="subsection-title">Properties:</h5>
+<dl>
+<table class="props">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>baseUrl</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>Url modules are relative to</p></td>
+</tr>
+<tr>
+<td class="name"><code>paths</code></td>
+<td class="type">
+<span class="param-type">Object</span>
+</td>
+<td class="description last"><p>Map of module names to module locations</p></td>
+</tr>
+<tr>
+<td class="name"><code>shim</code></td>
+<td class="type">
+<span class="param-type">Object</span>
+</td>
+<td class="description last"><p>Definition of modules that are loaded into the global space that need to be used a modules</p></td>
+</tr>
+<tr>
+<td class="name"><code>deps</code></td>
+<td class="type">
+<span class="param-type">string[]</span>
+</td>
+<td class="description last"><p>List of dependencies to be loaded before the first module is loaded.</p></td>
+</tr>
+<tr>
+<td class="name"><code>packages</code></td>
+<td class="type">
+<span class="param-type">Object[]</span>
+</td>
+<td class="description last"><p>List of package definition to map module names to directory structures</p></td>
+</tr>
+<tr>
+<td class="name"><code>transforms</code></td>
+<td class="type">
+<span class="param-type">Array.&lt;(string|function()|Object)></span>
+</td>
+<td class="description last"><p>List of transformations that process module source files.</p></td>
+</tr>
+</tbody>
+</table></dl>
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<span>, </span>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L27">lineno 27</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="Logger"><span class="type-signature">&lt;static> </span>Logger<span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Logger singleton and factory</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<span>, </span>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L96">lineno 96</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="Module"><span class="type-signature">&lt;static> </span>Module<span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Module constructor</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<span>, </span>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L93">lineno 93</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="Promise"><span class="type-signature">&lt;static> </span>Promise<span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Promise constructor</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<span>, </span>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L90">lineno 90</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="Utils"><span class="type-signature">&lt;static> </span>Utils<span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Helper Utilities</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
+<span>, </span>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L99">lineno 99</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+</dl>
 <h3 class="subsection-title">Methods</h3>
 <dl>
 <dt>
@@ -200,9 +336,9 @@ valid options.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js#L233">lineno 233</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L245">lineno 245</a>
 </li>
 </ul></dd>
 </dl>
@@ -260,15 +396,15 @@ instance of bit imports.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js#L178">lineno 178</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L190">lineno 190</a>
 </li>
 </ul></dd>
 <dt class="tag-see">See:</dt>
 <dd class="tag-see">
 <ul>
-<li><p><a href="Bitimports.html"><code>imports settings</code></a> for more details.</p></li>
+<li><p><a href="Bitimports.html"><code>imports settings</code></a> options for more details.</p></li>
 </ul>
 </dd>
 </dl>
@@ -348,9 +484,9 @@ returned when the module is imported.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js#L155">lineno 155</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L171">lineno 171</a>
 </li>
 </ul></dd>
 </dl>
@@ -387,15 +523,15 @@ instance of bit imports.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js#L195">lineno 195</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L207">lineno 207</a>
 </li>
 </ul></dd>
 <dt class="tag-see">See:</dt>
 <dd class="tag-see">
 <ul>
-<li><p><a href="Bitimports.html"><code>imports settings</code></a> for more details.</p></li>
+<li><p><a href="Bitimports.html"><code>imports settings</code></a> options for more details.</p></li>
 </ul>
 </dd>
 </dl>
@@ -446,9 +582,9 @@ with.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js#L92">lineno 92</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L114">lineno 114</a>
 </li>
 </ul></dd>
 </dl>
@@ -513,9 +649,9 @@ passed into the factory callback method.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js#L107">lineno 107</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L127">lineno 127</a>
 </li>
 </ul></dd>
 </dl>
@@ -574,9 +710,9 @@ mocked modules is needed.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js#L133">lineno 133</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L151">lineno 151</a>
 </li>
 </ul></dd>
 </dl>
@@ -631,9 +767,9 @@ workflow.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js">bit-imports.js</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js">bit-imports.js</a>
 <span>, </span>
-<a href="https://github.com/MiguelCastillo/bit-imports/blob/docs/bit-imports.js#L209">lineno 209</a>
+<a href="https://github.com/MiguelCastillo/bit-imports/blob/jsdoc/bit-imports.js#L221">lineno 221</a>
 </li>
 </ul></dd>
 </dl>
